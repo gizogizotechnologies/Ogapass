@@ -1,0 +1,1559 @@
+OGAPASS
+
+MVP Product Requirements Document (PRD)
+
+Project:
+
+OgaPass
+
+Parent Company:
+
+Gizogizo
+
+Technologies LimitedWorking Tagline: Learn. Prove. Grow.Product Category: Digital Apprenticeship & Skill VerificationVersion: MVP 1.0Status: Pre-development /
+
+NiYA
+
+Startup 3.0 preparation
+
+1. Executive Summary
+
+OgaPass
+
+is a digital apprenticeship and skill-verification platform designed for Nigeria's informal and practical skills ecosystem.
+
+The platform enables apprentices to create accounts independently, connect with masters, build structured apprenticeship records, and receive verified records of practical work and competencies.
+
+Masters can manage apprentices, record practical activities, provide evidence, and assess competencies.
+
+Employers can verify a worker's practical experience through a digital Skill Passport and QR verification system.
+
+The core principle of
+
+OgaPass
+
+is:
+
+Anyone can claim a skill, but
+
+OgaPass
+
+helps create evidence that can support that claim.
+
+OgaPass
+
+is not intended to replace government certification or recognized professional qualifications. Its initial purpose is to create a structured, portable and verifiable record of practical learning and experience.
+
+2. Problem Statement
+
+Nigeria has a large informal apprenticeship ecosystem through which young people acquire practical skills such as automobile repair, tailoring, welding, carpentry, phone repair, hairdressing and many other trades.
+
+However, practical experience acquired through informal apprenticeship can be difficult to document and verify.
+
+An apprentice may spend years learning a trade but leave the apprenticeship with little more than:
+
+"I worked with this master for three years."
+
+There may be no structured record showing:
+
+When training started
+
+What the apprentice learned
+
+What practical jobs they participated in
+
+What level of responsibility they had
+
+Which competencies were demonstrated
+
+Who verified the experience
+
+Whether the apprentice completed the training
+
+This creates uncertainty for both skilled workers and employers.
+
+OgaPass
+
+addresses this gap by creating a digital evidence trail around practical learning.
+
+3. Vision
+
+To become trusted digital infrastructure for documenting, verifying and connecting practical skills across Nigeria.
+
+4. Mission
+
+To help every skilled Nigerian build credible evidence of what they can do, regardless of whether their skills were acquired through formal education or informal apprenticeship.
+
+5. Core Product Statement
+
+OgaPass
+
+transforms practical apprenticeship experience into a portable, evidence-based digital Skill Passport.
+
+6. Target Users
+
+6.1 Apprentices
+
+Young people currently learning a trade or people with previous apprenticeship experience.
+
+They may be:
+
+New apprentices
+
+Existing apprentices
+
+Apprentices nearing completion
+
+People who have already completed apprenticeship
+
+Skilled workers seeking verification
+
+6.2 Masters/Trainers
+
+Experienced artisans or business owners who train apprentices.
+
+Examples:
+
+Mechanics
+
+Tailors
+
+Welders
+
+Carpenters
+
+Electricians
+
+Plumbers
+
+Barbers
+
+Hairdressers
+
+Phone technicians
+
+Furniture makers
+
+6.3 Employers
+
+Businesses or individuals looking for skilled workers.
+
+6.4 Organizations
+
+Potential institutional customers include:
+
+NGOs
+
+Government
+
+programmes
+
+Corporate social-impact
+
+programmes
+
+Training organizations
+
+Development organizations
+
+Youth empowerment
+
+programmes
+
+7. User Types and Permissions
+
+Apprentice
+
+Can:
+
+Create an account independently
+
+Create a profile
+
+Search/discover masters where available
+
+Request apprenticeship
+
+Accept master invitations
+
+View apprenticeship history
+
+View work records
+
+Confirm work records
+
+Dispute incorrect records
+
+View competencies
+
+View training timeline
+
+Access Skill Passport
+
+Control appropriate public-profile information
+
+Cannot:
+
+Self-verify their own competencies
+
+Mark their own claims as officially verified
+
+Modify master-created work records
+
+Master
+
+Can:
+
+Create an account
+
+Apply for master verification
+
+Create workshop/business profile
+
+Invite apprentices
+
+Accept apprentice requests
+
+Create apprenticeship records
+
+Record practical work
+
+Upload supporting evidence
+
+Assess competencies
+
+View apprentice progress
+
+Correct records
+
+Manage multiple apprentices
+
+Cannot:
+
+Automatically certify an apprentice beyond the authority granted by the
+
+OgaPass
+
+verification framework
+
+Modify an apprentice's private information without permission
+
+Employer
+
+Can:
+
+Scan Skill Passport QR codes
+
+View public verification information
+
+Search workers when the feature becomes available
+
+Request contact
+
+where
+
+permitted
+
+Verify passport status
+
+Cannot:
+
+View private apprentice information
+
+View private disputes
+
+Access private evidence without authorization
+
+Admin
+
+Can:
+
+Verify masters
+
+Manage users
+
+Review disputes
+
+Review reports
+
+Manage trade categories
+
+Manage competency frameworks
+
+Review suspicious activity
+
+Suspend accounts
+
+Revoke passports
+
+where
+
+justified
+
+Monitor platform activity
+
+8. Account Creation
+
+Apprentice
+
+An apprentice does NOT need a master before creating an
+
+OgaPass
+
+account.
+
+Flow:
+
+Create Account → Profile → Use
+
+OgaPass
+
+independently → Connect to Master later
+
+The apprentice can exist independently before entering an apprenticeship relationship.
+
+Master
+
+Flow:
+
+Create Account → Master Profile → Verification → Master Dashboard
+
+Employer
+
+Flow:
+
+Create Account → Employer Profile → Verification where necessary
+
+9. Apprentice Entry States
+
+OgaPass
+
+must support three major situations.
+
+9.1 New Apprentice
+
+The person is starting a new apprenticeship.
+
+The platform records the journey from the beginning.
+
+9.2 Existing Apprentice
+
+The person has already spent months or years learning.
+
+The master can create a historical record showing:
+
+Original start date
+
+OgaPass
+
+joining date
+
+Previous experience
+
+Existing competencies
+
+Current training stage
+
+Historical information must be clearly identified as historical.
+
+9.3 Completed Apprentice
+
+A person who completed apprenticeship before joining
+
+OgaPass
+
+can request verification of previous experience.
+
+Possible verification:
+
+Self-declared → Master confirmation → Evidence → Assessment
+
+The system must not automatically treat historical claims as verified.
+
+10. Master–Apprentice Relationship
+
+This is one of
+
+OgaPass's
+
+core systems.
+
+Option A — Master invitation
+
+Master:
+
+Add Apprentice → Generate invitation → Send code/link
+
+Apprentice:
+
+Create account → Accept invitation
+
+Option B — Apprentice request
+
+Apprentice:
+
+Find Master → Request Apprenticeship
+
+Master:
+
+Accept / Reject
+
+Once accepted:
+
+A verified apprenticeship relationship is created.
+
+Both parties can now interact with the same apprenticeship record.
+
+11. Apprenticeship Record
+
+Each apprenticeship receives a unique ID.
+
+Example:
+
+OP-APP-2026-00452
+
+The record contains:
+
+Master
+
+Apprentice
+
+Trade
+
+Start date
+
+Expected completion date
+
+Actual completion date
+
+Status
+
+Historical/current designation
+
+Training objectives
+
+Competencies
+
+Work records
+
+Assessments
+
+Possible status:
+
+Pending
+
+Active
+
+Paused
+
+Completed
+
+Terminated
+
+Disputed
+
+12. Practical Work Recording
+
+The master is the primary creator of practical work records.
+
+The apprentice does not simply type their own achievements into the verified history.
+
+Master selects:
+
+Apprentice → Record Work
+
+Then:
+
+Task
+
+Description
+
+Date
+
+Apprentice role
+
+Possible roles:
+
+Observed
+
+Assisted
+
+Performed under supervision
+
+Performed independently
+
+Evidence can be attached where appropriate.
+
+Evidence types:
+
+Photo
+
+Short video
+
+Document
+
+Assessment evidence
+
+The master submits the record.
+
+13. Apprentice Confirmation
+
+The apprentice receives a notification.
+
+Example:
+
+Master Musa recorded a practical task for you.
+
+The apprentice sees:
+
+Task
+
+Date
+
+Role
+
+Description
+
+Evidence
+
+Options:
+
+Confirm
+
+or
+
+Dispute
+
+If confirmed:
+
+Verified participation record
+
+If disputed:
+
+Record marked as disputed
+
+The master can review and correct the record.
+
+14. Work Record Integrity
+
+A work record should contain:
+
+Creator
+
+Date created
+
+Date of activity
+
+Apprentice
+
+Master
+
+Task
+
+Role
+
+Evidence status
+
+Confirmation status
+
+Modification history
+
+The platform should preserve an audit trail.
+
+15. Competency Framework
+
+A work record is not automatically a competency.
+
+Example:
+
+An apprentice participated in 20 brake repairs.
+
+That demonstrates experience.
+
+It does not automatically mean:
+
+"The apprentice is competent in brake servicing."
+
+Competency must be assessed separately.
+
+16. Competency Levels
+
+OgaPass
+
+should initially use a simple status system.
+
+Not assessed
+
+No competency decision has been made.
+
+Developing
+
+The apprentice is learning the competency.
+
+Demonstrated
+
+The apprentice has shown evidence of the competency.
+
+Verified
+
+The master or authorized assessor has confirmed the competency according to the applicable
+
+OgaPass
+
+assessment framework.
+
+Independently assessed
+
+An authorized external assessment has been completed.
+
+The final category should be introduced carefully and only where appropriate partnerships/standards exist.
+
+17. Example Competency
+
+Automobile Mechanics
+
+Brake Servicing
+
+Work records:
+
+Brake pad replacement × 8
+
+Brake inspection × 12
+
+Brake adjustment × 5
+
+Master assessment:
+
+Can independently perform brake pad replacement?
+
+Yes
+
+Competency:
+
+Verified
+
+18. Skill Passport
+
+The Skill Passport is generated from verified platform data.
+
+It should contain:
+
+Identity
+
+Name
+
+Trade
+
+Automobile Technician
+
+Apprenticeship
+
+Master
+
+Training period
+
+Status
+
+Verified competencies
+
+List of competencies and verification status.
+
+Experience
+
+Relevant verified work records.
+
+Verification
+
+Passport ID
+
+Verification status
+
+QR code
+
+19. Passport Verification
+
+Every passport receives a unique identifier.
+
+Example:
+
+OP-SP-2026-000452
+
+QR code leads to:
+
+OgaPass
+
+Verification Page
+
+The public page should show only approved information.
+
+Possible passport statuses:
+
+Valid
+
+Under Review
+
+Suspended
+
+Revoked
+
+Expired where applicable
+
+20. Employer Verification
+
+Employer scans:
+
+QR Code
+
+System displays:
+
+OgaPass
+
+Skill Passport
+
+Name
+
+Trade
+
+Apprenticeship status
+
+Verified competencies
+
+Verification level
+
+Passport status
+
+Verification date
+
+The employer does not receive access to the worker's private account.
+
+21. Verification Levels
+
+OgaPass
+
+should distinguish between different levels of evidence.
+
+Level 0 — Self-declared
+
+The user claims the skill.
+
+Level 1 — Relationship verified
+
+Master confirms the apprenticeship relationship.
+
+Level 2 — Experience verified
+
+Practical work has been recorded and confirmed.
+
+Level 3 — Competency verified
+
+A master or authorized assessor confirms competency.
+
+Level 4 — Independently assessed
+
+A recognized/authorized assessment has been completed.
+
+This hierarchy prevents
+
+OgaPass
+
+from treating every claim as equally trustworthy.
+
+22. Trust & Anti-Fraud System
+
+OgaPass
+
+should include:
+
+Master verification
+
+Two-party confirmation
+
+Evidence attachment
+
+Competency assessment
+
+Dispute mechanism
+
+Audit logs
+
+Account reporting
+
+Passport suspension
+
+Passport revocation
+
+Suspicious activity monitoring
+
+OgaPass
+
+should never claim to be completely fraud-proof.
+
+Its objective is to reduce inaccurate or fraudulent claims through layered verification.
+
+23. Dispute System
+
+Either master or apprentice can flag a record.
+
+Possible reasons:
+
+Wrong task
+
+Wrong date
+
+Incorrect role
+
+Did not participate
+
+Incorrect competency
+
+Fraudulent evidence
+
+Other
+
+Disputed records should not contribute to higher-level verification until resolved.
+
+24. MVP Screens
+
+Shared
+
+Splash screen
+
+Welcome
+
+Login
+
+Account creation
+
+Profile
+
+Notifications
+
+Apprentice
+
+Apprentice dashboard
+
+Find/request master
+
+Apprenticeship details
+
+Work history
+
+Work record details
+
+Confirm/dispute
+
+Competencies
+
+Apprenticeship timeline
+
+Skill Passport
+
+Passport settings
+
+Master
+
+Master dashboard
+
+Master profile
+
+Verification
+
+Apprentices
+
+Add apprentice
+
+Apprenticeship details
+
+Record work
+
+Upload evidence
+
+Competency assessment
+
+Progress
+
+Work history
+
+Employer
+
+QR scanner
+
+Passport verification page
+
+Public worker profile
+
+Admin
+
+Admin dashboard
+
+User management
+
+Master verification
+
+Dispute management
+
+Reports
+
+Passport management
+
+Trade management
+
+Competency management
+
+25. MVP Features
+
+The first build should contain only:
+
+Essential
+
+Authentication
+
+Apprentice account
+
+Master account
+
+Master verification
+
+Apprentice–master linking
+
+Apprenticeship records
+
+Work records
+
+Evidence
+
+Apprentice confirmation
+
+Dispute system
+
+Basic competencies
+
+Skill Passport
+
+QR verification
+
+Admin dashboard
+
+Not required for MVP
+
+AI assessment
+
+Job marketplace
+
+Payments
+
+E-learning
+
+Blockchain
+
+Advanced analytics
+
+Government integration
+
+Large-scale recruitment system
+
+Complex chat
+
+Automatic certification
+
+26. Technology
+
+Recommended initial architecture:
+
+Frontend
+
+Mobile-first React/PWA
+
+Backend
+
+Supabase
+
+/PostgreSQL
+
+Authentication
+
+Phone/email authentication
+
+Storage
+
+Cloud storage for photos/videos
+
+Verification
+
+Unique Passport ID + QR code
+
+Admin
+
+Web dashboard
+
+This approach keeps the MVP affordable and allows rapid iteration.
+
+27. Core Database Entities
+
+Initial database structure:
+
+users
+
+Account information.
+
+apprentices
+
+Apprentice-specific information.
+
+masters
+
+Master-specific information.
+
+employers
+
+Employer information.
+
+apprenticeships
+
+Master–apprentice relationships.
+
+work_records
+
+Practical work history.
+
+evidence
+
+Photos, videos and supporting files.
+
+work_confirmations
+
+Apprentice confirmation/dispute.
+
+competencies
+
+Trade-specific skills.
+
+assessments
+
+Competency assessments.
+
+skill_passports
+
+Passport information/status.
+
+audit_logs
+
+History of important system actions.
+
+notifications
+
+User notifications.
+
+reports
+
+Fraud/dispute reports.
+
+28. Core Product Flow
+
+The entire product revolves around:
+
+Account
+
+↓
+
+Master–Apprentice Relationship
+
+↓
+
+Apprenticeship
+
+↓
+
+Practical Work
+
+↓
+
+Evidence
+
+↓
+
+Apprentice Confirmation
+
+↓
+
+Competency Assessment
+
+↓
+
+Verified Skill History
+
+↓
+
+Skill Passport
+
+↓
+
+Employer Verification
+
+29. Revenue Model
+
+OgaPass
+
+should use a freemium B2B2C model.
+
+Apprentices
+
+Basic access:
+
+Free
+
+Masters
+
+Free basic account.
+
+Potential paid:
+
+Master Pro
+
+For advanced apprentice management.
+
+Employers
+
+Potential revenue:
+
+Advanced verification
+
+Recruitment
+
+Talent search
+
+Organizations
+
+Potential revenue:
+
+Enterprise licensing
+
+Sponsored apprenticeship
+
+programmes
+
+Cohort monitoring
+
+Impact reporting
+
+Pricing will be validated after funding and market research.
+
+30. Initial Pilot
+
+Proposed pilot:
+
+20 Masters
+
+50 Apprentices
+
+5 Trades
+
+The pilot will test:
+
+Account creation
+
+Master linking
+
+Work recording
+
+Confirmation
+
+Competency assessment
+
+Skill Passport
+
+QR verification
+
+Master adoption
+
+Employer usefulness
+
+Willingness to pay
+
+These are proposed pilot targets, not existing achievements.
+
+31. Success Metrics
+
+Primary:
+
+Active apprentices
+
+Verified masters
+
+Active apprenticeships
+
+Work records created
+
+Work records confirmed
+
+Competencies assessed
+
+Skill Passports issued
+
+Passport verifications
+
+Employer usage
+
+Apprenticeship completion
+
+Secondary:
+
+Master retention
+
+Apprentice retention
+
+Dispute rate
+
+Verification turnaround time
+
+User satisfaction
+
+Willingness to pay
+
+Employment/opportunity outcomes
+
+32. ₦1 Million
+
+NiYA
+
+Deployment
+
+Proposed allocation:
+
+Category
+
+Amount
+
+MVP development
+
+₦350,000
+
+Research & validation
+
+₦120,000
+
+Infrastructure
+
+₦80,000
+
+UI/UX & branding
+
+₦70,000
+
+Pilot operations
+
+₦120,000
+
+Marketing
+
+₦100,000
+
+Equipment/content
+
+₦60,000
+
+Legal/admin
+
+₦50,000
+
+Contingency
+
+₦50,000
+
+Total
+
+₦1,000,000
+
+The exact budget should be adjusted after
+
+NiYA
+
+publishes its Startup 3.0 requirements and after we establish actual vendor/development costs.
+
+33. Post-Grant Execution
+
+Phase 1 — Research
+
+Interview:
+
+Apprentices
+
+Masters
+
+Employers
+
+Phase 2 — Prototype
+
+Test the user experience before full development.
+
+Phase 3 — MVP
+
+Build the core
+
+OgaPass
+
+system.
+
+Phase 4 — Pilot
+
+Deploy to the initial user group.
+
+Phase 5 — Measure
+
+Analyze:
+
+Adoption
+
+Usage
+
+Verification
+
+Trust
+
+Willingness to pay
+
+Outcomes
+
+Phase 6 — Refine
+
+Improve the product using real evidence.
+
+Phase 7 — Scale
+
+Expand to additional locations and institutional partners.
+
+34. Product Principles
+
+OgaPass
+
+must follow these principles:
+
+1. Free entry
+
+Anyone can create an account.
+
+2. No self-verification
+
+Users cannot make their own claims automatically verified.
+
+3. Evidence over claims
+
+Important skills should have
+
+supporting
+
+evidence.
+
+4. Two-sided accountability
+
+Master records; apprentice confirms.
+
+5. Experience ≠ competency
+
+Participating in a job does not automatically prove mastery.
+
+6. Historical experience is allowed
+
+People can join after starting or completing apprenticeship.
+
+7. Privacy by design
+
+Private information remains private unless the user authorizes sharing.
+
+8. Transparency
+
+Verification levels must be visible.
+
+9. No false certification
+
+OgaPass
+
+should not present its Skill Passport as a government certificate unless appropriately authorized.
+
+10. Mobile-first
+
+The product must work for users who primarily rely on smartphones.
+
+35. Long-Term Vision
+
+The MVP begins with:
+
+Apprenticeship records
+
+But the long-term
+
+OgaPass
+
+ecosystem can expand into:
+
+Apprenticeship
+
+→ Skill Verification
+
+→ Digital Skill Passport
+
+→ Employment
+
+→ Contracts
+
+→ Business opportunities
+
+→ Entrepreneurship
+
+→ Lifelong professional skill history
+
+The long-term ambition is:
+
+To create a trusted digital skills identity layer for Nigeria's practical workforce.
+
+36.
+
+OgaPass
+
+in One Sentence
+
+OgaPass
+
+is a digital apprenticeship and skill-verification platform that helps Nigerians document practical training, verify competencies and carry trusted evidence of their skills into employment and entrepreneurship.
+
+37.
+
+NiYA
+
+Positioning
+
+For
+
+NiYA
+
+Startup 3.0, the project should be presented as:
+
+A Nigerian technology solution designed to strengthen the country's existing apprenticeship ecosystem by transforming informal practical experience into structured, verifiable and portable digital skill records.
+
+The project is currently at the concept/pre-development stage, with research, validation, MVP development and pilot deployment planned after funding.
+
+38. The Core
+
+OgaPass
+
+Innovation
+
+The fundamental product loop is:
+
+Master records → Apprentice confirms → Evidence supports → Competency is assessed → Skill Passport is generated → Employer verifies.
+
+This is the mechanism that differentiates
+
+OgaPass
+
+from a normal CV, certificate repository or apprenticeship marketplace.
+
+39. MVP Definition of Done
+
+The first version of
+
+OgaPass
+
+should not be considered complete merely because the application can register users.
+
+The MVP is complete when a real test can successfully perform this journey:
+
+1. Apprentice creates account
+
+↓
+
+2. Master creates/accepts apprenticeship
+
+↓
+
+3. Master records practical work
+
+↓
+
+4. Apprentice receives notification
+
+↓
+
+5. Apprentice confirms the record
+
+↓
+
+6. Master assesses a competency
+
+↓
+
+7. Verified competency appears in the apprentice profile
+
+↓
+
+8. Skill Passport is generated
+
+↓
+
+9. Employer scans QR
+
+↓
+
+10. Employer successfully verifies the passport
+
+If this complete journey works reliably,
+
+OgaPass
+
+has demonstrated its core product.
+
+40. Immediate Development Priority
+
+When development begins, the first engineering sprint should focus only on:
+
+Authentication → User roles → Master/Apprentice linking → Apprenticeship record.
+
+After that:
+
+Work records → Confirmation → Evidence → Competencies → Passport → QR verification → Admin.
+
+Do not build the entire long-term vision before testing the core loop.
+
+Current
+
+OgaPass
+
+Status
+
+Concept: ✅Problem definition: ✅Market opportunity: ✅Competitive positioning: ✅Revenue model: ✅User flows: ✅Trust framework: ✅MVP architecture: ✅PRD: ✅Funding plan: ✅Impact framework: ✅
+
+Still required for the complete
+
+NiYA
+
+package:
+
+Final Nigerian market statistics/evidence pack
+
+Detailed financial projections
+
+12-month milestones
+
+Risk/mitigation table
+
+Team/project-lead structure
+
+Founder/presenter profile
+
+NiYA
+
+application answers
+
+90-second pitch
+
+Pitch deck
+
+Demo storyboard
+
+Post-grant research plan
+
+Final brand/logo assets
+
+OgaPass
+
+should remain Project 02 until these components are completed. We should not start Project 03 yet.
